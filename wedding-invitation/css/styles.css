@@ -53,6 +53,42 @@ a:focus-visible,
     transition: opacity .4s ease, visibility .4s ease;
 }
 
+/* here */
+/* Music Toggle */
+#music-toggle {
+    position: fixed;
+    left: 12px;
+    top: calc(12px + env(safe-area-inset-top, 0px));
+    z-index: 6;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--gold);
+    background: var(--ivory);
+    color: var(--ink);
+    font-size: 16px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition: opacity .4s ease, visibility .4s ease, transform .2s ease;
+}
+
+#music-toggle:active {
+    transform: scale(.94);
+}
+
+#music-toggle:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+body.intro-active #music-toggle {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+/* here */
+
 body.intro-active #lang {
     opacity: 0;
     visibility: hidden;
@@ -91,7 +127,7 @@ body.intro-active #lang {
 #sparkles.show {
     opacity: 1;
 }
-/* here */
+
 header,
 .section-heading,
 .ev-carousel,
@@ -102,7 +138,7 @@ footer {
     position: relative;
     z-index: 2;
 }
-/* here */
+
 .spark {
     position: absolute;
     z-index: 0;
@@ -1137,9 +1173,15 @@ footer {
     :lang(kn) .section-heading {
         font-size: 28px;
     }
+
+    #music-toggle {
+        left: 24px;
+        top: calc(20px + env(safe-area-inset-top, 0px));
+        width: 40px;
+        height: 40px;
+    }
 }
 
-/* here------------------------------------------- */
 
 /* Tablet & Laptop: Wider Rotatable Celebrations Carousel */
 @media (min-width: 768px) {
@@ -1175,6 +1217,13 @@ footer {
         width: 44px;
         height: 44px;
     }
+
+    #music-toggle {
+        left: 24px;
+        top: calc(20px + env(safe-area-inset-top, 0px));
+        width: 40px;
+        height: 40px;
+    }
 }
 
 @media (min-width: 1024px) {
@@ -1196,7 +1245,6 @@ footer {
     }
 }
 
-/* here--------------------------------------------- */
 
 /* Laptop & Desktop: 4-column Photo Gallery */
 @media (min-width: 1024px) {
@@ -1208,7 +1256,7 @@ footer {
 }
 
 /* Reduced Motion */
-/* here */
+
 @media (prefers-reduced-motion: reduce) {
     * {
         transition: none !important;
@@ -1235,4 +1283,3 @@ footer {
         opacity: .45;
     }
 }
-/* here */

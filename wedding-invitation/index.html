@@ -18,7 +18,12 @@
 
 <body>
     <button id="lang" type="button">ಕನ್ನಡ</button>
-
+    <!-- here -->
+    <button id="music-toggle" type="button" aria-label="Play background music" aria-pressed="false">
+        <span aria-hidden="true">🔇</span>
+    </button>
+    <audio id="bg-music" src="images/music.mp3" loop preload="auto"></audio>
+    <!-- here -->
     <div id="cover">
         <button id="env" type="button">
             <span class="back"></span>
@@ -75,7 +80,7 @@
                     <div class="ev-track">
                         <article class="ev" data-index="0" data-pos="active">
                             <span class="ev-num" aria-hidden="true">01</span>
-                            <h3 data-i18n="ev1Title">Reception in Hassan</h3>
+                            <h3 data-i18n="ev1Title">Wedding Reception</h3>
                             <span class="ev-rule" aria-hidden="true"></span>
                             <p class="date" data-i18n="ev1Date">Sunday, 14 February 2027</p>
                             <p class="time" data-i18n="ev1Time">7 pm onwards</p>
@@ -90,7 +95,7 @@
                             <h3 data-i18n="ev2Title">Wedding ceremony</h3>
                             <span class="ev-rule" aria-hidden="true"></span>
                             <p class="date" data-i18n="ev2Date">Monday, 15 February 2027</p>
-                            <p class="time" data-i18n="ev2Time">10 am onwards</p>
+                            <p class="time" data-i18n="ev2Time">9:30 am onwards</p>
                             <p class="venue" data-i18n="venueHassan">Jnanakshi Kalyana Mantapa, Hassan</p>
                             <p class="meal" data-i18n="ev2Meal">Followed by Lunch</p>
                             <a href="https://www.google.com/maps/search/?api=1&query=Jnanakshi+Kalyana+Mantapa+Hassan"
@@ -99,12 +104,13 @@
 
                         <article class="ev" data-index="2" data-pos="prev">
                             <span class="ev-num" aria-hidden="true">03</span>
-                            <h3 data-i18n="ev3Title">Reception in Mysuru</h3>
+                            <h3 data-i18n="ev3Title">Beegara Outana</h3>
+                            <p class="ev-subtitle" data-i18n="ev3Subtitle">(Reception in Mysuru)</p>
                             <span class="ev-rule" aria-hidden="true"></span>
                             <p class="date" data-i18n="ev3Date">Sunday, 21 February 2027</p>
-                            <p class="time" data-i18n="ev3Time">10 am onwards</p>
+                            <p class="time" data-i18n="ev3Time">11 am onwards</p>
                             <p class="venue" data-i18n="venueMysuru">Srinidhi Convention Hall, Mysuru</p>
-                            <p class="meal" data-i18n="ev3Meal">Lunch served, veg and non-veg</p>
+                            <p class="meal" data-i18n="ev3Meal">Followed by Lunch (veg and non-veg served)</p>
                             <a href="https://www.google.com/maps/search/?api=1&query=Srinidhi+Convention+Hall+Mysuru"
                                 target="_blank" rel="noopener" data-i18n="directions">Get directions</a>
                         </article>
@@ -120,11 +126,11 @@
                     </button>
                     <div class="ev-dots" role="tablist" aria-label="Select event">
                         <button class="ev-dot is-active" type="button" role="tab" aria-selected="true"
-                            aria-label="Event 1: Reception in Hassan" data-slide="0"></button>
+                            aria-label="Event 1: Wedding Reception" data-slide="0"></button>
                         <button class="ev-dot" type="button" role="tab" aria-selected="false"
                             aria-label="Event 2: Wedding ceremony" data-slide="1"></button>
                         <button class="ev-dot" type="button" role="tab" aria-selected="false"
-                            aria-label="Event 3: Reception in Mysuru" data-slide="2"></button>
+                            aria-label="Event 3: Beegara Outana (Reception in Mysuru)" data-slide="2"></button>
                     </div>
                     <button class="ev-btn" id="ev-next" type="button" aria-label="Next event">
                         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
@@ -140,8 +146,7 @@
         <section class="countdown-section" aria-label="Wedding countdown">
             <h2 class="section-heading" data-i18n="countdownTitle">Until we tie the knot</h2>
 
-            <div class="countdown" id="countdown" role="timer" aria-live="off"
-                data-target="2027-02-15T10:00:00+05:30">
+            <div class="countdown" id="countdown" role="timer" aria-live="off" data-target="2027-02-15T09:30:00+05:30">
                 <div class="cd-item">
                     <span class="cd-num" id="cd-days">00</span>
                     <span class="cd-label" data-i18n="cdDays">Days</span>

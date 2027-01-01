@@ -13,12 +13,12 @@ const reducedMotion = typeof window.matchMedia === 'function'
 const spawnSparkles = (el, opts) => (
     el && typeof window.renderSparkles === 'function'
         ? window.renderSparkles(el, opts)
-        : { stop() {} }
+        : { stop() { } }
 );
 
 // Start random sparkles on the envelope cover
 const coverSparkles = spawnSparkles(cover, { count: 25 });
-let introSparkles = { stop() {} };
+let introSparkles = { stop() { } };
 let mainSparklesStarted = false;
 
 function startMainSparkles() {
@@ -40,7 +40,7 @@ if (cover) {
     document.body.style.overflow = 'hidden';
 }
 
-let startAutoRotate = () => {};
+let startAutoRotate = () => { };
 
 function revealMain() {
     introSparkles.stop();
@@ -353,5 +353,70 @@ if (langBtn) {
             if (copy[key]) node.textContent = copy[key];
         });
         langBtn.textContent = lang === 'kn' ? 'English' : 'ಕನ್ನಡ';
+    });
+}
+
+// Background Music
+const bgMusic = $('bg-music');
+const musicToggle = $('music-toggle');
+
+if (bgMusic && musicToggle) {
+    let userMuted = false;
+
+    const updateMusicUI = isPlaying => {
+        musicToggle.setAttribute('aria-pressed', String(isPlaying));
+        musicToggle.setAttribute('aria-label', isPlaying ? 'Pause background music' : 'Play background music');
+        musicToggle.innerHTML = `<span aria-hidden="true">${isPlaying ? '🔊' : '🔇'}</span>`;
+    };
+
+    const tryPlayMusic = () => {
+        if (userMuted || !bgMusic.paused) return;
+        bgMusic.play()
+            .then(() => {
+                updateMusicUI(true);
+                removeUnlockListeners();
+            })
+            .catch(() => {
+                // Autoplay blocked by browser; will start on first user interaction
+                updateMusicUI(false);
+
+                bgMusic.play()
+                    .then(() => {
+                        updateMusicUI(true);
+                        removeUnlockListeners();
+                    })
+                    .catch(err => {
+                        console.error('Audio playback failed:', err.name, err.message);
+                        updateMusicUI(false);
+                    });
+            });
+    };
+
+    const removeUnlockListeners = () => {
+        document.removeEventListener('click', tryPlayMusic);
+        document.removeEventListener('touchstart', tryPlayMusic);
+        document.removeEventListener('keydown', tryPlayMusic);
+    };
+
+    // Attempt autoplay on page load
+    tryPlayMusic();
+    // bgMusic.volume = 0.1;
+
+    // Fallback: start on the very first interaction (e.g. tapping the envelope)
+    document.addEventListener('click', tryPlayMusic);
+    document.addEventListener('touchstart', tryPlayMusic, { passive: true });
+    document.addEventListener('keydown', tryPlayMusic);
+
+    musicToggle.addEventListener('click', e => {
+        e.stopPropagation();
+        if (bgMusic.paused) {
+            userMuted = false;
+            tryPlayMusic();
+            // bgMusic.volume = 0.1;
+        } else {
+            userMuted = true;
+            bgMusic.pause();
+            updateMusicUI(false);
+        }
     });
 }
