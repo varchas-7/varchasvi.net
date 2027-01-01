@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Kareyole: Varchasvi &amp; Isha</title>
+    <meta name="claude:search"
+        content="A wedding invitation for Varchasvi and Isha. Tap the burgundy letter envelope to see the ceremony details, and a photo gallery, in English or Kannada.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,600&family=Marcellus&family=Great+Vibes&family=Pinyon+Script&family=Noto+Serif+Kannada:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/translations.js" defer></script>
+    <script src="js/sparkles.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <button id="lang" type="button">ಕನ್ನಡ</button>
+
+    <div id="cover">
+        <button id="env" type="button">
+            <span class="back"></span>
+            <span class="letter">
+                <i><span data-i18n="letterTag">#IshVar</span></i>
+            </span>
+            <span class="pocket">
+                <svg viewBox="0 0 400 300" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M0 0L200 165L0 300z" fill="#f4e4c4" />
+                    <path d="M400 0L200 165L400 300z" fill="#f1dfbb" />
+                    <path d="M0 300L200 135L400 300z" fill="#fbf0d8" stroke="#c99a52" stroke-width="1.5" />
+                </svg>
+            </span>
+            <span class="flap">
+                <svg viewBox="0 0 400 165" preserveAspectRatio="none" aria-hidden="true">
+                    <polygon points="0,0 400,0 200,165" fill="#f8ead0" />
+                    <path d="M12 4L200 156L388 4" fill="none" stroke="#c99a52" stroke-width="2" />
+                </svg>
+            </span>
+            <span class="seal" aria-hidden="true"><i>V&amp;I</i><i>V&amp;I</i></span>
+            <span class="top">
+                <h1 data-i18n="title">Kareyole</h1>
+                <span data-i18n="subtitle">(An Invitation)</span>
+            </span>
+            <span class="front">
+                <span data-i18n="from">From Varchasvi &amp; Isha</span>
+            </span>
+        </button>
+        <span class="glow"></span>
+        <span class="hint" data-i18n="tapHint">Tap the envelope to open</span>
+    </div>
+
+    <div id="intro" aria-hidden="true">
+        <p id="intro-text" data-i18n="introText">Together with our families, we invite you to wedding of Varchasvi &amp;
+            Isha</p>
+    </div>
+
+    <div id="sparkles" aria-hidden="true"></div>
+
+    <main id="main" tabindex="-1" inert>
+        <header>
+            <div class="header-ornament" aria-hidden="true"><span></span></div>
+            <p class="invite-lead" data-i18n="inviteLead">Together with our families, we invite you to our wedding</p>
+            <div class="header-ornament bottom" aria-hidden="true"><span></span></div>
+            <h2 data-i18n="coupleNames">Varchasvi &amp; Isha</h2>
+        </header>
+
+        <section class="events-section" aria-label="Celebrations">
+            <h2 class="section-heading" data-i18n="celebrationsTitle">Celebrations</h2>
+
+            <div class="ev-carousel" id="ev-carousel" role="region" aria-roledescription="carousel"
+                aria-label="Reception and wedding ceremony details" tabindex="0">
+                <div class="ev-viewport" id="ev-viewport">
+                    <div class="ev-track">
+                        <article class="ev" data-index="0" data-pos="active">
+                            <span class="ev-num" aria-hidden="true">01</span>
+                            <h3 data-i18n="ev1Title">Reception in Hassan</h3>
+                            <span class="ev-rule" aria-hidden="true"></span>
+                            <p class="date" data-i18n="ev1Date">Sunday, 14 February 2027</p>
+                            <p class="time" data-i18n="ev1Time">7 pm onwards</p>
+                            <p class="venue" data-i18n="venueHassan">Jnanakshi Kalyana Mantapa, Hassan</p>
+                            <p class="meal" data-i18n="ev1Meal">Followed by Dinner</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Jnanakshi+Kalyana+Mantapa+Hassan"
+                                target="_blank" rel="noopener" data-i18n="directions">Get directions</a>
+                        </article>
+
+                        <article class="ev" data-index="1" data-pos="next">
+                            <span class="ev-num" aria-hidden="true">02</span>
+                            <h3 data-i18n="ev2Title">Wedding ceremony</h3>
+                            <span class="ev-rule" aria-hidden="true"></span>
+                            <p class="date" data-i18n="ev2Date">Monday, 15 February 2027</p>
+                            <p class="time" data-i18n="ev2Time">10 am onwards</p>
+                            <p class="venue" data-i18n="venueHassan">Jnanakshi Kalyana Mantapa, Hassan</p>
+                            <p class="meal" data-i18n="ev2Meal">Followed by Lunch</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Jnanakshi+Kalyana+Mantapa+Hassan"
+                                target="_blank" rel="noopener" data-i18n="directions">Get directions</a>
+                        </article>
+
+                        <article class="ev" data-index="2" data-pos="prev">
+                            <span class="ev-num" aria-hidden="true">03</span>
+                            <h3 data-i18n="ev3Title">Reception in Mysuru</h3>
+                            <span class="ev-rule" aria-hidden="true"></span>
+                            <p class="date" data-i18n="ev3Date">Sunday, 21 February 2027</p>
+                            <p class="time" data-i18n="ev3Time">10 am onwards</p>
+                            <p class="venue" data-i18n="venueMysuru">Srinidhi Convention Hall, Mysuru</p>
+                            <p class="meal" data-i18n="ev3Meal">Lunch served, veg and non-veg</p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Srinidhi+Convention+Hall+Mysuru"
+                                target="_blank" rel="noopener" data-i18n="directions">Get directions</a>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="ev-controls">
+                    <button class="ev-btn" id="ev-prev" type="button" aria-label="Previous event">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="ev-dots" role="tablist" aria-label="Select event">
+                        <button class="ev-dot is-active" type="button" role="tab" aria-selected="true"
+                            aria-label="Event 1: Reception in Hassan" data-slide="0"></button>
+                        <button class="ev-dot" type="button" role="tab" aria-selected="false"
+                            aria-label="Event 2: Wedding ceremony" data-slide="1"></button>
+                        <button class="ev-dot" type="button" role="tab" aria-selected="false"
+                            aria-label="Event 3: Reception in Mysuru" data-slide="2"></button>
+                    </div>
+                    <button class="ev-btn" id="ev-next" type="button" aria-label="Next event">
+                        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+                <!-- <p class="ev-hint" data-i18n="carouselHint">Swipe or tap a card to explore</p> -->
+            </div>
+        </section>
+
+        <section class="countdown-section" aria-label="Wedding countdown">
+            <h2 class="section-heading" data-i18n="countdownTitle">Until we tie the knot</h2>
+
+            <div class="countdown" id="countdown" role="timer" aria-live="off"
+                data-target="2027-02-15T10:00:00+05:30">
+                <div class="cd-item">
+                    <span class="cd-num" id="cd-days">00</span>
+                    <span class="cd-label" data-i18n="cdDays">Days</span>
+                </div>
+                <div class="cd-item">
+                    <span class="cd-num" id="cd-hours">00</span>
+                    <span class="cd-label" data-i18n="cdHours">Hours</span>
+                </div>
+                <div class="cd-item">
+                    <span class="cd-num" id="cd-minutes">00</span>
+                    <span class="cd-label" data-i18n="cdMinutes">Minutes</span>
+                </div>
+                <div class="cd-item">
+                    <span class="cd-num" id="cd-seconds">00</span>
+                    <span class="cd-label" data-i18n="cdSeconds">Seconds</span>
+                </div>
+            </div>
+
+            <p class="countdown-done" id="countdown-done" data-i18n="countdownDone" hidden>
+                The wedding celebrations have begun!
+            </p>
+        </section>
+
+        <section class="inv-section" aria-label="Download wedding invitation card">
+            <h2 class="section-heading" data-i18n="downloadTitle">Invitation Card</h2>
+
+            <div class="inv-download">
+                <p class="inv-download-label" data-i18n="downloadNote">Save the wedding &amp; reception invitation card
+                </p>
+                <div class="inv-download-actions">
+                    <a class="inv-btn inv-btn-primary" href="images/inv.png"
+                        download="Varchasvi-Isha-Wedding-Invitation.png">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        <span data-i18n="downloadCard">Download Invitation</span>
+                    </a>
+                    <a class="inv-btn inv-btn-outline" href="images/inv.png" target="_blank" rel="noopener">
+                        <span data-i18n="viewCard">View Full Card</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <h2 class="section-heading" data-i18n="galleryTitle">Our moments</h2>
+            <div id="gal" tabindex="0" aria-label="Photo gallery">
+                <img src="images/p1.jpg" alt="Isha twirling as Varchasvi holds her hand" loading="lazy">
+                <img src="images/p2.jpg" alt="Varchasvi kissing Isha on the forehead" loading="lazy">
+                <img src="images/p3.jpg" alt="Walking hand in hand on the lawn" loading="lazy">
+                <img src="images/p4.jpg" alt="Holding hands, close up" loading="lazy">
+            </div>
+            <p class="gal-hint" data-i18n="swipeHint">Swipe to see more</p>
+        </section>
+
+        <footer>
+            <p data-i18n="footerNote">Your presence and blessings mean the world to us.</p>
+        </footer>
+    </main>
+</body>
+
+</html>
